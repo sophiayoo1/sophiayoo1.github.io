@@ -14,6 +14,29 @@ permalink: /publications/
     </p>
   </div>
 
+  <!-- ===== 2026 ===== -->
+  <div class="pub-year-group">
+    <div class="pub-year">2026</div>
+
+    <div class="pub-card" id="dissertation">
+      <div class="pub-figure">
+        <img src="{{ '/assets/img/papers/sophia-yoo-3mt.png' | relative_url }}" alt="Three Minute Thesis slide illustrating layered network defenses and safer Internet routes">
+      </div>
+      <div class="pub-content">
+        <span class="pub-venue">Ph.D. Dissertation · Princeton University</span>
+        <div class="pub-title">
+          Cooperative Network Systems for Protecting Internet Users
+        </div>
+        <div class="pub-authors">
+          <strong>Sophia S. Yoo</strong>
+        </div>
+        <div class="pub-links">
+          <a href="{{ '/documents/Sophia_Yoo_Dissertation.pdf' | relative_url }}" class="pub-link" target="_blank" rel="noopener">Dissertation (PDF)</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <!-- ===== 2024 ===== -->
   <div class="pub-year-group">
     <div class="pub-year">2024</div>
