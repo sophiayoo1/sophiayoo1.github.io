@@ -28,12 +28,13 @@ permalink: /publications/
           Cooperative Network Systems for Protecting Internet Users
         </div>
         <div class="pub-authors">
-          <strong>Sophia S. Yoo</strong>
+          <strong>Sophia Yoo</strong>
         </div>
         <div class="pub-links">
           <a href="{{ '/documents/Sophia_Yoo_Dissertation.pdf' | relative_url }}" class="pub-link" target="_blank" rel="noopener">Dissertation (PDF)</a>
           <a href="https://www.youtube.com/watch?v=jp7f3e58zl0" class="pub-link" target="_blank" rel="noopener">Talk (3MT Final Showcase)</a>
         </div>
+        <div class="pub-award">3MT Finalist</div>
       </div>
     </div>
   </div>
